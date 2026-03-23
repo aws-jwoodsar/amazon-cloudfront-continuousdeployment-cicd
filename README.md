@@ -1,6 +1,6 @@
 # amazon-cloudfront-continuousdeployment-cicd
 
-## Introduction
+## Introduction - Test
 
 AWS CloudFront continuous deployment extends the functionality of your CloudFront distributions by allowing you to test and validate configuration changes to a small percentage of live traffic before extending to your wider audience. Integrating this functionality to your existing CloudFront distributions allows businesses and corporations to create a blue-green strategy to ensure a consistent experience throughout a users’ sessions without the worry of causing breaks to their production sites. 
 
